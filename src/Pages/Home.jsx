@@ -9,7 +9,7 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
             <div className="relative">
               <div className="w-32 h-32 rounded-full overflow-hidden ring-4 ring-indigo-200 shadow-xl">
-                <img src="src/assets/foto.jpeg" alt="Foto Anda" className="w-full h-full object-cover" />
+                <img src="foto.jpeg" alt="Foto Anda" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-2 right-0 bg-indigo-600 text-white text-xs px-2 py-1 rounded-md shadow">Mahasiswa</div>
             </div>
