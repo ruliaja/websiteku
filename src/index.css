@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Responsive table for small screens: converts rows to card-like items */
+@layer components {
+  @media (max-width: 640px) {
+    .responsive-table thead { display: none; }
+    .responsive-table tbody tr {
+      display: block;
+      margin-bottom: 0.6rem;
+      border: 1px solid theme('colors.gray.200');
+      border-radius: 0.5rem;
+      padding: 0.5rem;
+      background: theme('colors.white');
+    }
+    .responsive-table tbody td {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0.5rem;
+      border-bottom: 0;
+    }
+    .responsive-table tbody td::before {
+      content: attr(data-label);
+      font-weight: 600;
+      color: rgba(0,0,0,0.6);
+      margin-right: 0.5rem;
+    }
+
+    /* Make action buttons stacked on mobile */
+    .responsive-actions { display: flex; flex-direction: column; gap: 0.5rem; }
+    .responsive-actions .btn { width: 100%; }
+  }
+}
+
+/* Small adjustments for layout spacing on all screens */
+@layer utilities {
+  .bg-blur {
+    filter: blur(6px);
+  }
+}
